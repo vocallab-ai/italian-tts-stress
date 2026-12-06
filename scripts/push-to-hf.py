@@ -21,7 +21,10 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO_ID = "vocallab-ai/italian-tts-stress"
+# The GitHub org is vocallab-ai; the Hugging Face namespace is vocallab.
+# They are not the same string and the mismatch fails as a 404 on an org
+# that does not exist.
+REPO_ID = "vocallab/italian-tts-stress"
 
 # (source in this repo, name on the Hub)
 FILES = [

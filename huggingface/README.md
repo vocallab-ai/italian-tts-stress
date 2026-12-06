@@ -52,7 +52,7 @@ audibly wrong to any Italian speaker.
 ```python
 from datasets import load_dataset
 
-lex = load_dataset("vocallab-ai/italian-tts-stress", "stress_lexicon", split="train")
+lex = load_dataset("vocallab/italian-tts-stress", "stress_lexicon", split="train")
 lex[0]
 # {'plain': 'acida', 'accented': 'àcida', 'stress_index': 0,
 #  'stressed_char': 'à', 'syllable_pattern': 'sdrucciola_or_hiatus'}
