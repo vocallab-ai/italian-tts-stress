@@ -18,6 +18,9 @@ synthesised Italian gets used for narration. A system that defaults to penultima
 stress says *artro-SCO-pia* for `artroscopia` — audibly wrong to any Italian
 speaker, and wrong in a way that undermines an otherwise good voice.
 
+Also on the Hugging Face Hub, with the tables browsable and loadable:
+[`vocallab/italian-tts-stress`](https://huggingface.co/datasets/vocallab/italian-tts-stress).
+
 ## What was measured
 
 One commercial neural TTS API, Italian (`it-IT`), on 2026-11-23. Three voices: two
