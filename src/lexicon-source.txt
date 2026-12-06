@@ -1,0 +1,70 @@
+# Authored source for data/stress-lexicon.csv, in brace notation:
+#   stem{a,b,c}  ->  stem+a, stem+b, stem+c
+# Every form is written with its accent exactly as a dictionary headword
+# prints it (Treccani / DOP). Regenerate the CSV with scripts/build.mjs.
+
+## STRESS_WORDS
+tèndin{e,i} bicìpit{e,i} tricìpit{e,i} quadricìpit{e,i}
+fèmor{e,i} scàpol{a,e} clavìcol{a,e} vèrtebr{a,e} còstol{a,e} ròtul{a,e} mandìbol{a,e}
+zìgom{o,i} tìmpan{o,i} esòfag{o,i} stòmac{o,i} fégat{o,i} pàncreas ùter{o,i} pròstat{a,e}
+tiròid{e,i} deltòid{e,i} ventrìcol{o,i} follìcol{o,i} testìcol{o,i} mùscol{o,i}
+càpsul{a,e} cèllul{a,e} molècol{a,e} ghiàndol{a,e} vàlvol{a,e} alvèol{o,i} artèri{a,e}
+encèfal{o,i} epidèrmid{e,i} aràcnid{e,i} piràmid{e,i} caròtid{e,i} paròtid{e,i}
+glòttid{e,i} epiglòttid{e,i} ìrid{e,i} còrne{a,e} pàlpebr{a,e} nàtic{a,he} ìnguin{e,i}
+pòllic{e,i} ìndic{e,i} mìgnol{o,i} gómit{o,i} vìscer{e,i} òrgan{o,i} glòbul{o,i}
+acròmion sìnfisi epìfisi diàfisi apòfisi ipòfisi diàstol{e,i} sìstol{e,i}
+diàgnosi prògnosi pròtesi sìntom{o,i} sìndrom{e,i} fàrmac{o,i} èmbol{o,i} ìtter{o,i}
+metàstasi anàlisi diàlisi paràlisi sìntesi ipòtesi
+fìstol{a,e} pùstol{a,e} vescìcol{a,e} pàpul{a,e} nòdul{o,i} tubèrcol{o,i} càlcol{o,i}
+pòlip{o,i} èrni{a,e} insònni{a,e} emicràni{a,e} sciàtic{a,he}
+collàgen{e,i} antìgen{e,i} patògen{o,a,i,e} cancerògen{o,a,i,e} ossìgeno idrògeno
+elèttrod{o,i} termòmetr{o,i} centìmetr{o,i} millìmetr{o,i} chilòmetr{o,i}
+perìmetr{o,i} diàmetr{o,i} paràmetr{o,i} baròmetr{o,i}
+càmer{a,e} telecàmer{a,e} fotocàmer{a,e} vìrgol{a,e} resìdu{o,a,i,e}
+cutàne{o,a,i,e} sottocutàne{o,a,i,e} spontàne{o,a,i,e} istantàne{o,a,i,e}
+simultàne{o,a,i,e} momentàne{o,a,i,e} temporàne{o,a,i,e} estràne{o,a,i,e}
+òsse{o,a,i,e}
+cardiòlog{o,a,i,he} radiòlog{o,a,i,he} neuròlog{o,a,i,he} psicòlog{o,a,i,he}
+ginecòlog{o,a,i,he} dermatòlog{o,a,i,he} oncòlog{o,a,i,he} uròlog{o,a,i,he}
+biòlog{o,a,i,he} patòlog{o,a,i,he} fisiòlog{o,a,i,he}
+anàlog{o,a,hi,he} catàlog{o,hi} diàlog{o,hi} pròlog{o,hi} epìlog{o,hi} monòlog{o,hi}
+mèdic{o,a,i,he} clìnic{o,a,i,he} crònic{o,a,i,he} chirùrgic{o,a,i,he}
+ortopèdic{o,a,i,he} diagnòstic{o,a,i,he} terapèutic{o,a,i,he} farmacològic{o,a,i,he}
+patològic{o,a,i,he} fisiològic{o,a,i,he} anatòmic{o,a,i,he} sintomàtic{o,a,i,he}
+asintomàtic{o,a,i,he} cardìac{o,a,i,he} artroscòpic{o,a,i,he} endoscòpic{o,a,i,he}
+radiogràfic{o,a,i,he} ecogràfic{o,a,i,he} tomogràfic{o,a,i,he} antibiòtic{o,a,i,he}
+analgèsic{o,a,i,he} anestètic{o,a,i,he} tòssic{o,a,i,he} allèrgic{o,a,i,he}
+diabètic{o,a,i,he} emorràgic{o,a,i,he} ischèmic{o,a,i,he} trombòtic{o,a,i,he}
+artrìtic{o,a,i,he} reumàtic{o,a,i,he} asmàtic{o,a,i,he} epilèttic{o,a,i,he}
+anèmic{o,a,i,he} estètic{o,a,i,he} nevràlgic{o,a,i,he}
+tècnic{o,a,i,he} scientìfic{o,a,i,he} specìfic{o,a,i,he} elèttric{o,a,i,he}
+elettrònic{o,a,i,he} meccànic{o,a,i,he} automàtic{o,a,i,he} matemàtic{o,a,i,he}
+informàtic{o,a,i,he} fìsic{o,a,i,he} chìmic{o,a,i,he} biològic{o,a,i,he}
+tecnològic{o,a,i,he} econòmic{o,a,i,he} polìtic{o,a,i,he} giurìdic{o,a,i,he}
+stòric{o,a,i,he} geogràfic{o,a,i,he} pràtic{o,a,i,he} teòric{o,a,i,he}
+lògic{o,a,i,he} sistemàtic{o,a,i,he} problemàtic{o,a,i,he} caratterìstic{o,a,i,he}
+artìstic{o,a,i,he} statìstic{o,a,i,he} analìtic{o,a,i,he} sintètic{o,a,i,he}
+genètic{o,a,i,he} magnètic{o,a,i,he} energètic{o,a,i,he} tèrmic{o,a,i,he}
+acùstic{o,a,i,he} òttic{o,a,i,he} plàstic{o,a,i,he} metàllic{o,a,i,he}
+orgànic{o,a,i,he} dinàmic{o,a,i,he} stàtic{o,a,i,he} clàssic{o,a,i,he}
+pùbblic{o,a,i,he} ùnic{o,a,i,he} tìpic{o,a,i,he} crìtic{o,a,i,he} bàsic{o,a,i,he}
+grammàtic{a,he} repùbblic{a,he} mùsic{a,he} fàbbric{a,he}
+àcid{o,a,i,e} lìquid{o,a,i,e} sòlid{o,a,i,e} ràpid{o,a,i,e} vàlid{o,a,i,e}
+ùtil{e,i} fàcil{e,i} diffìcil{e,i} sìmil{e,i} mòbil{e,i} stàbil{e,i} débol{e,i}
+possìbil{e,i} impossìbil{e,i} probàbil{e,i} variàbil{e,i} flessìbil{e,i}
+sensìbil{e,i} visìbil{e,i} disponìbil{e,i} compatìbil{e,i} responsàbil{e,i}
+affidàbil{e,i} gestìbil{e,i}
+sémplic{e,i} dùplic{e,i} trìplic{e,i} moltéplic{e,i}
+nùmer{o,i} artìcol{o,i} capìtol{o,i} tìtol{o,i} sècol{o,i} perìod{o,i} mètod{o,i}
+mòdul{o,i} fòrmul{a,e} règol{a,e} sìngol{o,a,i,e} màssim{o,a,i,e} mìnim{o,a,i,e}
+òttim{o,a,i,e} ùltim{o,a,i,e} pròssim{o,a,i,e} càric{o,hi}
+sàtur{o,a,i,e}
+àre{a,e} lìne{a,e} nùcle{o,i} órdin{e,i} màrgin{e,i} immàgin{e,i} orìgin{e,i}
+tèrmin{e,i} vèrtic{e,i} còdic{e,i} giùdic{e,i} màcchin{a,e} pàgin{a,e}
+fenòmen{o,i} àtom{o,i} stìmol{o,i} ostàcol{o,i} veìcol{o,i} spettàcol{o,i}
+perìcol{o,i} àngol{o,i} triàngol{o,i} rettàngol{o,i} cìrcol{o,i} mùltipl{o,a,i,e}
+ùndici dódici trédici quattórdici quìndici sédici
+
+## IA_SHORT_WORDS
+manìa manìe farmacìa farmacìe malattìa malattìe
+epilessìa epilessìe dislessìa dislessìe anoressìa anoressìe

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Italian lexical stress in neural TTS: a misplacement pattern, and two fixes"
+message: "If you use this dataset or the findings, please cite it."
+type: dataset
+authors:
+  - name: "VocalLab AI"
+    website: "https://www.vocallab.ai"
+abstract: >-
+  An 808-form Italian stress lexicon with dictionary-grade annotation, a 48-suffix
+  rule set for learned Greek-derived -ia words, and explicit exclusion lists for
+  stress-bearing homographs and words with two accepted stresses. Accompanied by
+  measurements showing that a commercial neural text-to-speech system misplaces
+  Italian lexical stress on sdrucciole and -ia words when given plain orthography,
+  that the error is independent of voice and of voice cloning, and that both a
+  written grave accent and a pronunciation-dictionary entry correct it. Stress was
+  measured from vowel durations in per-phone timings rather than by ear.
+keywords:
+  - text-to-speech
+  - speech synthesis
+  - Italian
+  - lexical stress
+  - prosody
+  - pronunciation lexicon
+  - grapheme-to-phoneme
+license: CC-BY-4.0
+url: "https://www.vocallab.ai"
+repository-code: "https://github.com/vocallab-ai/italian-tts-stress"
+date-released: 2026-12-06
