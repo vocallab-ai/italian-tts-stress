@@ -1,0 +1,50 @@
+# The dataset is generated from src/lexicon-source.txt. If someone edits the CSV
+# by hand, or adds a word to the source without regenerating, the two drift and
+# the "reproducible" claim in the README stops being true. This catches that.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: The committed CSV matches its source
+        run: node scripts/build.mjs --check
+      - name: Every accented form deaccents back to its key
+        run: |
+          node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            const PLAIN = { "à":"a","è":"e","é":"e","ì":"i","ò":"o","ó":"o","ù":"u" };
+            const lines = readFileSync("data/stress-lexicon.csv","utf8").trim().split("\n").slice(1);
+            let bad = 0, seen = new Set();
+            for (const line of lines) {
+              const [plain, accented, idx, ch] = line.split(",");
+              const back = [...accented.normalize("NFC")].map(c => PLAIN[c] ?? c).join("");
+              if (back !== plain) { console.error(`key mismatch: ${accented} -> ${back}, expected ${plain}`); bad++; }
+              if ([...accented.normalize("NFC")][Number(idx)] !== ch) { console.error(`stress_index wrong: ${accented} idx ${idx}`); bad++; }
+              if (seen.has(plain)) { console.error(`duplicate key: ${plain}`); bad++; }
+              seen.add(plain);
+            }
+            console.log(`${lines.length} forms checked`);
+            if (bad) process.exit(1);
+          '
+      - name: Citation metadata is valid
+        run: |
+          python3 -c "import json;json.load(open('.zenodo.json'));print('.zenodo.json ok')"
+          python3 -c "
+          import sys
+          try: import yaml
+          except ImportError: print('pyyaml absent, skipping CITATION.cff parse'); sys.exit(0)
+          d=yaml.safe_load(open('CITATION.cff',encoding='utf-8'))
+          for k in ('cff-version','title','authors','license'):
+              assert k in d, 'CITATION.cff missing '+k
+          print('CITATION.cff ok')
+          "

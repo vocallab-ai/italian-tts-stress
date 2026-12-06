@@ -1,0 +1,8 @@
+condition,word,runs,correct_stress,exact,note
+plain_orthography,artroscopia,36,15,approximate,"Misplaced as artro-SCO-pia in ~21 of 36 runs. Pooled across three voices (two stock, one cloned); the source record gives the pooled figure as approximate and does not break it down per voice, so no per-voice split is published here."
+delivery_mode_stable,artroscopia,,,not_recorded,"A 'stable' delivery setting produced no change in error rate. The source record states this qualitatively without run counts, so none are given."
+written_accent,artroscopìa,18,18,exact,"Grave accent on the stressed vowel."
+written_accent,tèndine,18,18,exact,"Grave accent on the stressed vowel."
+written_accent,collàgene,18,18,exact,"Grave accent on the stressed vowel."
+pronunciation_dictionary,artroscopia,8,8,exact,"Dictionary entry supplying stress as its own token immediately before the vowel."
+inline_ipa,artroscopia,,,not_recorded,"Inline IPA had no effect: the stress marks were dropped before synthesis. Qualitative finding, no run counts in the source record."

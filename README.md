@@ -63,6 +63,7 @@ Attaching it to the vowel as `"ˈi"` was rejected outright.
 | `data/ia-rules.json` | 48 `-ìa` suffixes, 18 exceptions, the 6-character floor |
 | `data/excluded-homographs.csv` | 10 pairs where stress carries meaning |
 | `data/excluded-dual-stress.csv` | words with two accepted stresses |
+| `data/measurements.csv` | the run counts behind the table above, with the approximate and unrecorded figures marked as such |
 | `src/lexicon-source.txt` | the authored source, in brace notation |
 
 Every accented form is written as a dictionary headword prints it (Treccani, DOP).
@@ -107,8 +108,14 @@ dictionary before adding an entry; a bug report describes a symptom, not the tar
 ## Reproducing
 
 ```bash
-node scripts/build.mjs      # regenerates data/stress-lexicon.csv from src/
+node scripts/build.mjs           # regenerate data/stress-lexicon.csv from src/
+node scripts/build.mjs --check   # verify the committed CSV matches its source
 ```
+
+CI runs the `--check` on every push, and separately verifies that each accented
+form deaccents back to its key, that `stress_index` points at the character
+`stressed_char` names, and that no key appears twice. A hand-edit to the CSV that
+drifts from the source fails the build.
 
 The build asserts what the production loader asserts: exactly one accent per form,
 never on the final letter, and no duplicate keys. A form that fails is dropped rather
