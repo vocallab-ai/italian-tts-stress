@@ -1,5 +1,8 @@
 # Italian lexical stress in neural TTS: a misplacement pattern, and two fixes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919218.svg)](https://doi.org/10.5281/zenodo.24919218)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 An 808-form Italian stress lexicon, the rule set that goes with it, and the
 measurements that motivated them.
 
@@ -19,7 +22,9 @@ stress says *artro-SCO-pia* for `artroscopia` — audibly wrong to any Italian
 speaker, and wrong in a way that undermines an otherwise good voice.
 
 Also on the Hugging Face Hub, with the tables browsable and loadable:
-[`vocallab/italian-tts-stress`](https://huggingface.co/datasets/vocallab/italian-tts-stress).
+[`vocallab/italian-tts-stress`](https://huggingface.co/datasets/vocallab/italian-tts-stress),
+and archived on Zenodo with a citable DOI:
+[10.5281/zenodo.24919218](https://doi.org/10.5281/zenodo.24919218).
 
 ## What was measured
 
@@ -145,8 +150,15 @@ longer. Do not read the aligner's stress marks.
 
 ## Citing
 
-See `CITATION.cff`. Data is CC BY 4.0 — use it, including commercially, with
-attribution.
+> VocalLab AI (2026). *Italian lexical stress in neural TTS: a misplacement
+> pattern, and two fixes*. Zenodo. https://doi.org/10.5281/zenodo.24919218
+
+`10.5281/zenodo.24919218` is the concept DOI: it always resolves to the latest
+version. Cite it unless you specifically need to pin this deposit, which is
+`10.5281/zenodo.24919219`.
+
+Machine-readable metadata is in `CITATION.cff`. Data is CC BY 4.0 — use it,
+including commercially, with attribution.
 
 Built while fixing Italian pronunciation in production at
 [VocalLab](https://www.vocallab.ai).

@@ -23,6 +23,14 @@ keywords:
   - pronunciation lexicon
   - grapheme-to-phoneme
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24919218
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24919218
+    description: "Concept DOI — always resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.24919219
+    description: "Version DOI — this deposit"
 url: "https://www.vocallab.ai"
 repository-code: "https://github.com/vocallab-ai/italian-tts-stress"
-date-released: 2026-12-06
+date-released: 2026-12-07

@@ -30,6 +30,8 @@ configs:
 
 # Italian Lexical Stress Lexicon for TTS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919218.svg)](https://doi.org/10.5281/zenodo.24919218)
+
 808 Italian word forms annotated with the position of the stressed vowel, for
 correcting lexical stress in text-to-speech.
 
@@ -149,7 +151,14 @@ Every accented form is written as a dictionary headword prints it (Treccani, DOP
 
 ## Citation
 
-See `CITATION.cff` in the
+> VocalLab AI (2026). *Italian lexical stress in neural TTS: a misplacement
+> pattern, and two fixes*. Zenodo. https://doi.org/10.5281/zenodo.24919218
+
+`10.5281/zenodo.24919218` is the concept DOI and always resolves to the latest
+version. The [Zenodo record](https://doi.org/10.5281/zenodo.24919218) is the
+archived snapshot, with the same tables plus the build scripts.
+
+Machine-readable metadata is in `CITATION.cff` in the
 [GitHub repository](https://github.com/vocallab-ai/italian-tts-stress).
 
 Built while fixing Italian pronunciation in production at
